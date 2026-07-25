@@ -14,10 +14,9 @@ __pycache__/
 # Streamlit
 .streamlit/
 
-# Large data files (regenerate via: python data_fetch.py)
+# Raw data files (regenerate via: python data_fetch.py)
 data/raw/
-data/cleaned/
-data/*.geojson
+data/*_v2.geojson
 
 # OS files
 .DS_Store
